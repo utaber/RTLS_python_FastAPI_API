@@ -1,11 +1,23 @@
-# fastAPI learn
+# PBL-513 RTLS API
 ## by utab
 
-**Commit RULES:**
-- must commit everyday, and only do it when ending the day
-- message include: the number of days, what you did, idk(optional)
-example:
+## Requirements:
+make sure you have installed python and FastAPI Framework
+
+## Installation:
+- git pull this repo
 ```bash
- git commit -m "day 1: create an AI capable of annihilating the entire human species; today, my cat seems upset about me not giving her luxurious food (dried anchovy)"
+ git pull https://github.com/utaber/RTLS_python_FastAPI_API.git
  ```
- note: always kept it short in real world scenario
+
+- install it's requirements
+```bash
+ pip install requirements.txt
+ ``` 
+run this in virtual environment (optional)
+
+- run this app :>
+
+
+note: this is just a substitute for the real API
+ 
